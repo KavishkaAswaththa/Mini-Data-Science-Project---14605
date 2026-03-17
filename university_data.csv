@@ -1,0 +1,21 @@
+Student_ID,Stream,Z_Score,District,Sub_1,Sub_2,Sub_3,Interests,Recommended_Course
+STU001,Maths,2.150,Colombo,A,A,A,IT,Computer Science
+STU002,Bio,1.850,Kandy,A,B,A,Medicine,Medicine
+STU003,Commerce,1.450,Galle,B,B,A,Management,Business Administration
+STU004,Maths,1.720,Colombo,A,B,B,IT,Software Engineering
+STU005,Arts,1.200,Matara,B,C,A,Education,Law
+STU006,Maths,1.980,Gampaha,A,A,B,Engineering,Civil Engineering
+STU007,Bio,1.650,Kurunegala,A,B,B,Agriculture,Agriculture
+STU008,Commerce,1.550,Kalutara,A,A,C,Management,Accounting
+STU009,Maths,1.350,Colombo,B,B,C,IT,Information Technology
+STU010,Bio,2.300,Jaffna,A,A,A,Medicine,Medicine
+STU011,Arts,1.100,Kandy,B,C,C,Social,International Relations
+STU012,Commerce,1.250,Galle,C,B,B,Finance,Financial Management
+STU013,Maths,1.880,Gampaha,A,A,B,IT,Data Science
+STU014,Bio,1.420,Ratnapura,B,B,B,Science,Biological Science
+STU015,Maths,1.600,Matara,B,A,B,Engineering,Electronic Engineering
+STU016,Commerce,1.750,Colombo,A,A,A,Management,Business Analytics
+STU017,Arts,1.450,Badulla,A,B,A,Language,English Literature
+STU018,Maths,1.150,Anuradhapura,C,C,B,IT,Information Systems
+STU019,Bio,1.920,Kandy,A,A,B,Research,Molecular Biology
+STU020,Commerce,1.100,Puttalam,C,C,B,Management,Human Resources
